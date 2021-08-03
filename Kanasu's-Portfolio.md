@@ -1,1 +1,16 @@
-This is a new document. 
+# Title of the Document
+
+## Subtitle of the Document
+
+### The document heading
+
+#### What happens now?
+
+Here is the documentation.
+
+
+| column 1 | column 2 | column 3 | column 4 |
+--- | --- | --- | --- | 
+| Column Text 1 | Column Text 2 | Column Text 3 | Column Text 4 | 
+
+
