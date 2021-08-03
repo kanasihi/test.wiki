@@ -15,4 +15,9 @@ Here is the documentation.
 
 ![Columbia University](https://github.com/kanasihi/test/blob/main/Columbia%201.jpg)
 
+For more details, please contact [kanasu@sipstack.com](mailto:knagathihalli@sipstack.com) or check out 
+
+[dreamistify.wordpress.com](Dreamistify.wordpress.com)
+  
+
 
