@@ -13,4 +13,6 @@ Here is the documentation.
 --- | --- | --- | --- | 
 | Column Text 1 | Column Text 2 | Column Text 3 | Column Text 4 | 
 
+![Columbia University](https://github.com/kanasihi/test/blob/main/Columbia%201.jpg)
+
 
