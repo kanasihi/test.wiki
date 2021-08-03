@@ -16,7 +16,7 @@
 
 Here is the documentation.
 
-<div align="left">
+<div align="center">
       <a href="https://youtu.be/ySo9IDdRuck">
          <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
       </a>
